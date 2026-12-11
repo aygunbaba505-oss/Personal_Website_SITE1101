@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aygun Babayeva's magical academy personal portfolio.">
+  <title>Aygun Babayeva | The Great Hall</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div class="letter-overlay" id="letter-overlay" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+    <div class="letter-stars" aria-hidden="true"></div>
+    <div class="delivered-envelope" id="delivered-envelope" aria-hidden="false">
+      <span class="envelope-flap"></span>
+      <span class="envelope-seal" id="envelope-seal">
+        <span class="seal-inner">AB</span>
+      </span>
+    </div>
+    <span class="floating-feather feather-one" aria-hidden="true"></span>
+    <span class="floating-feather feather-two" aria-hidden="true"></span>
+    <article class="acceptance-letter crest-reveal" id="acceptance-letter" tabindex="-1" aria-label="Hogwarts-inspired magical crest reveal">
+      <div class="crest-rings" aria-hidden="true">
+        <span></span><span></span>
+      </div>
+      <div class="academy-crest" aria-hidden="true">
+        <span class="crest-lion">A</span>
+        <span class="crest-stars">✦ · ✦</span>
+      </div>
+      <h2 id="letter-title">Your story begins at Hogwarts.</h2>
+      <button class="wax-button" id="enter-academy" type="button" aria-label="Enter the magical portfolio">
+        <span>Enter the Magical World</span>
+      </button>
+      <div class="crest-particles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </article>
+  </div>
+
+  <div class="map-navigation" aria-label="Academy map navigation">
+    <button class="map-toggle" type="button" aria-expanded="false" aria-controls="map-routes">
+      <span aria-hidden="true">✦</span>
+      <span class="sr-only">Open academy map</span>
+    </button>
+    <nav class="map-routes" id="map-routes" aria-label="Explore the academy">
+      <a href="index.html" data-map="home"><span>I</span> The Great Hall</a>
+      <a href="about.html" data-map="about"><span>II</span> Student Archives</a>
+      <a href="projects.html" data-map="projects"><span>III</span> Magical Classrooms</a>
+      <a href="journey.html" data-map="journey"><span>IV</span> Astronomy Tower</a>
+    </nav>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="crest" href="index.html" aria-label="Aygun Babayeva, home">
+        <span>AB</span>
+      </a>
+      <p class="academy-name">The Academy of Knowledge</p>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="projects.html" data-nav="projects">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="great-hall" aria-labelledby="hero-title">
+      <div class="enchanted-ceiling" aria-hidden="true">
+        <i class="star star-one"></i><i class="star star-two"></i><i class="star star-three"></i>
+      </div>
+      <div class="candles" aria-hidden="true">
+        <span style="--x:12%;--d:-1.1s;--h:55px"></span>
+        <span style="--x:20%;--d:-2.6s;--h:38px"></span>
+        <span style="--x:33%;--d:-.4s;--h:48px"></span>
+        <span style="--x:68%;--d:-1.8s;--h:42px"></span>
+        <span style="--x:82%;--d:-3.1s;--h:58px"></span>
+        <span style="--x:91%;--d:-.8s;--h:36px"></span>
+      </div>
+      <div class="great-hall-tables" aria-hidden="true">
+        <div class="hall-table hall-table-left"><span class="table-candle"></span><span class="table-book"></span><span class="table-goblet"></span></div>
+        <div class="hall-table hall-table-right"><span class="table-candle"></span><span class="table-book"></span><span class="table-goblet"></span></div>
+      </div>
+      <div class="hall-architecture" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="hall-copy reveal">
+        <p class="hall-kicker"><span>✦</span> Welcome to the Great Hall</p>
+        <h1 id="hero-title">Aygun<br><em>Babayeva</em></h1>
+        <p>Computer Engineering student, curious mind and keeper of an ever-growing archive of ideas.</p>
+        <div class="hall-actions">
+          <a class="gold-button" href="about.html">Enter the Archives</a>
+          <a class="text-link" href="projects.html">Explore inventions <span>→</span></a>
+        </div>
+      </div>
+
+      <figure class="hall-frame reveal reveal-delay">
+        <span class="time-turner" aria-label="An antique time-turner ornament"><i></i><i></i></span>
+        <div class="hall-frame-inner">
+          <img src="images/aygun-babayeva.jpg" alt="Portrait of Aygun Babayeva">
+        </div>
+        <figcaption>
+          <span>Student archive</span>
+          <strong>Folio I</strong>
+        </figcaption>
+      </figure>
+
+      <aside class="daily-prophecy reveal">
+        <span>Today's inscription</span>
+        <p>“Curiosity is the key that opens every secret door.”</p>
+        <span class="wand-ornament" aria-hidden="true"><i></i></span>
+      </aside>
+      <div class="house-ribbons" aria-label="Four academy house colors">
+        <i title="Forest house"></i><i title="Burgundy house"></i><i title="Gold house"></i><i title="Wood house"></i>
+      </div>
+    </section>
+
+    <section class="moving-stairways" aria-labelledby="stairways-title">
+      <header class="section-heading reveal">
+        <p class="section-index">Choose your passage</p>
+        <h2 id="stairways-title">The Academy Awaits</h2>
+      </header>
+      <div class="stair-grid">
+        <a class="stair-link stair-archives reveal" href="about.html">
+          <span class="stair-number">II</span>
+          <span class="stair-image">
+            <img src="images/academy-map.png" alt="Academy map with an enchanted castle and candlelight">
+          </span>
+          <span class="stair-label">Student Archives</span>
+          <strong>Discover the story</strong>
+        </a>
+        <a class="stair-link stair-inventions reveal reveal-delay" href="projects.html">
+          <span class="stair-number">III</span>
+          <span class="stair-image">
+            <img src="images/magic-study-desk.png" alt="Magical study desk with books and a golden lamp">
+          </span>
+          <span class="stair-label">Magical Inventions</span>
+          <strong>Study the work</strong>
+        </a>
+        <a class="stair-link stair-future reveal" href="journey.html">
+          <span class="stair-number">IV</span>
+          <span class="stair-image">
+            <img src="images/hogwarts-night-sky.jpg" alt="Magical castle beneath a star-filled night sky">
+          </span>
+          <span class="stair-label">Astronomy Tower</span>
+          <strong>Follow the stars</strong>
+        </a>
+      </div>
+      <button class="moving-staircase" type="button" aria-label="Change the direction of the moving staircase">
+        <span class="staircase-steps" aria-hidden="true"></span>
+        <span>Turn the Staircase</span>
+      </button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-crest" href="index.html" aria-label="Back to Great Hall">AB</a>
+      <p>The Academy of Knowledge</p>
+      <nav aria-label="Footer navigation">
+        <a href="about.html">Archives</a>
+        <a href="projects.html">Inventions</a>
+        <a href="journey.html">Future</a>
+        <a href="https://github.com/aygunbaba505-oss/Personal_Website_SITE1101" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <small>© Aygun Babayeva</small>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

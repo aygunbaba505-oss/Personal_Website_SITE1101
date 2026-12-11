@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aygun Babayeva's academic projects and magical inventions.">
+  <title>Magical Classrooms | Aygun Babayeva</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects">
+  <div class="map-navigation" aria-label="Academy map navigation">
+    <button class="map-toggle" type="button" aria-expanded="false" aria-controls="map-routes"><span aria-hidden="true">✦</span><span class="sr-only">Open academy map</span></button>
+    <nav class="map-routes" id="map-routes" aria-label="Explore the academy">
+      <a href="index.html" data-map="home"><span>I</span> The Great Hall</a>
+      <a href="about.html" data-map="about"><span>II</span> Student Archives</a>
+      <a href="projects.html" data-map="projects"><span>III</span> Magical Classrooms</a>
+      <a href="journey.html" data-map="journey"><span>IV</span> Astronomy Tower</a>
+    </nav>
+  </div>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="crest" href="index.html" aria-label="Aygun Babayeva, home"><span>AB</span></a>
+      <p class="academy-name">The Academy of Knowledge</p>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="sr-only">Toggle navigation</span><span class="hamburger" aria-hidden="true"></span></button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="projects.html" data-nav="projects">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="classroom-opening" aria-labelledby="projects-title">
+      <div class="potion-shelf" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="classroom-heading reveal">
+        <p class="section-index">Department of Magical Inventions</p>
+        <h1 id="projects-title">Magical<br><em>Classrooms</em></h1>
+      </div>
+      <p class="classroom-deck reveal reveal-delay">Academic experiments, carefully recorded as discoveries.</p>
+      <button class="bubbling-cauldron" type="button" aria-label="Brew a project potion">
+        <span class="cauldron-bubbles" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="cauldron-pot" aria-hidden="true"></span>
+        <span class="cauldron-label">Brew a discovery</span>
+      </button>
+    </section>
+
+    <section class="invention-gallery" aria-label="Academic projects">
+      <div class="potion-bottles" aria-label="Potion specimens">
+        <button class="potion-bottle potion-one" type="button" data-target="#project-one" aria-label="Reveal Project 1 potion">
+          <span></span><small>Logic</small>
+        </button>
+        <button class="potion-bottle potion-two" type="button" data-target="#hour-of-code" aria-label="Reveal Hour of Code potion">
+          <span></span><small>Charms</small>
+        </button>
+        <button class="potion-bottle potion-three" type="button" data-target="#robotics" aria-label="Reveal Robotics potion">
+          <span></span><small>Movement</small>
+        </button>
+      </div>
+      <article class="invention invention-one reveal" id="project-one">
+        <div class="invention-frame">
+          <img src="images/not-gate.jpg" alt="NOT gate circuit built on a solderless breadboard">
+          <span class="specimen-number">Project 1</span>
+        </div>
+        <div class="invention-copy">
+          <p class="invention-kind">SITE 1101 · Team 14 · Fall 2026</p>
+          <h2>Building Logic Gates from Scratch</h2>
+          <p>A hands-on team project exploring the fundamentals of digital electronics. We built NOT, AND and OR logic gates using transistors, resistors, pushbuttons and LEDs, alongside a bonus XOR gate in collaboration with Team 55.</p>
+          <ul aria-label="Project areas">
+            <li>Hardware</li><li>Logic Gates</li><li>Transistors</li><li>Teamwork</li>
+          </ul>
+          <div class="project-actions">
+            <button class="project-detail-button" type="button" data-open-project-modal>Read More</button>
+            <a class="project-video-button" href="https://www.youtube.com/watch?v=4vTzn4rwM-o" target="_blank" rel="noopener noreferrer">Watch Video</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="invention invention-hour reveal" id="hour-of-code">
+        <div class="invention-copy">
+          <p class="invention-kind">SITE 1101 · Team 14 · Fall 2026</p>
+          <h2>Hour of Code – Teaching Algorithms to Children</h2>
+          <p>A community project where our team visited a local school and introduced sixth-grade students to basic programming and algorithms through interactive coding activities.</p>
+          <p class="project-contribution"><strong>My contribution:</strong> I explained the Random section of the Bug Arena game, helped teach the children and actively participated in engaging them throughout the lesson.</p>
+          <p class="project-contribution"><strong>Details:</strong> Secondary School No. 13 of Zangilan District, Baku · 12 students · Class 6A · Microsoft MakeCode</p>
+          <ul aria-label="Project areas">
+            <li>Microsoft MakeCode</li><li>Algorithms</li><li>Teaching</li><li>Teamwork</li>
+          </ul>
+          <div class="project-actions">
+            <a class="project-video-button" href="https://youtu.be/-psbb3i_A3Q" target="_blank" rel="noopener noreferrer">Watch Video</a>
+          </div>
+        </div>
+        <div class="invention-frame">
+          <img src="images/hour-of-code.jpg" alt="Hour of Code team at Secondary School No. 13">
+          <span class="specimen-number">Project 2</span>
+        </div>
+      </article>
+
+      <article class="invention invention-robotics reveal" id="robotics">
+        <div class="invention-frame">
+          <img src="images/drawing-robot.jpg" alt="Team working with a LEGO Mindstorms EV3 drawing robot">
+          <span class="specimen-number">Project 3</span>
+        </div>
+        <div class="invention-copy">
+          <p class="invention-kind">SITE 1101 · Robotics Project · Fall 2026</p>
+          <h2>Building an Autonomous Drawing Robot</h2>
+          <p>A robotics team project where we built and programmed a LEGO Mindstorms EV3 robot to follow predefined paths and draw lines on a surface.</p>
+          <p class="project-contribution"><strong>My contribution:</strong> I helped write the robot's movement code and tested it during lab sessions. I also suggested ideas for the project video, participated in the roleplay and helped keep the team motivated and organized.</p>
+          <ul aria-label="Project areas">
+            <li>LEGO Mindstorms EV3</li><li>JavaScript</li><li>Robotics</li><li>Sensors</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="project-modal" id="logic-gates-modal" role="dialog" aria-modal="true" aria-labelledby="logic-gates-modal-title" aria-hidden="true">
+    <div class="project-modal-backdrop" data-close-project-modal></div>
+    <article class="project-modal-panel">
+      <button class="project-modal-close" type="button" aria-label="Close project details" data-close-project-modal>&times;</button>
+      <header class="project-modal-header">
+        <p class="section-index">SITE 1101 · Team 14 · Fall 2026</p>
+        <h2 id="logic-gates-modal-title">Building Logic Gates from Scratch</h2>
+      </header>
+      <div class="project-modal-content">
+        <section>
+          <h3>Overview</h3>
+          <p>In this team project, we explored how computer hardware works at its most fundamental level. Using a solderless breadboard, NPN transistors (PN2222), resistors, pushbuttons and LEDs, we built three fundamental logic gates (NOT, AND and OR) ourselves. Our team of four also developed an XOR gate as a bonus project in collaboration with Team 55.</p>
+        </section>
+        <section>
+          <h3>How the Gates Work</h3>
+          <ul>
+            <li><strong>NOT Gate:</strong> Produces the opposite of its input. When the button is pressed, the LED turns off; when released, the LED turns on.</li>
+            <li><strong>AND Gate:</strong> Built using two transistors connected in series. The LED lights up only when both buttons are pressed.</li>
+            <li><strong>OR Gate:</strong> Built using two transistors connected in parallel. The LED lights up when at least one button is pressed.</li>
+            <li><strong>XOR Gate (Bonus):</strong> The LED lights up when exactly one button is pressed, but not when both are pressed.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>My Contribution</h3>
+          <p>I personally built and explained the NOT gate. I also collaborated with my teammates on building and explaining the other gates, contributed to writing the video script, organized project content and helped prepare and review the project documentation.</p>
+        </section>
+        <section>
+          <h3>What I Learned</h3>
+          <ul>
+            <li>Understanding transistors as electronic switches.</li>
+            <li>Building basic logic gates using electronic components.</li>
+            <li>Reading and interpreting circuit diagrams.</li>
+            <li>Understanding the importance of resistors in electronic circuits.</li>
+            <li>Practical breadboard experience and teamwork.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Tools &amp; Components</h3>
+          <p>Breadboard, PN2222 transistors, 330 Ω and 2 kΩ resistors, LEDs, pushbuttons, jumper wires and a 5V power supply.</p>
+        </section>
+        <section class="project-modal-videos">
+          <h3>Project Videos</h3>
+          <div>
+            <a href="https://www.youtube.com/watch?v=4vTzn4rwM-o" target="_blank" rel="noopener noreferrer">NOT, AND and OR Gates</a>
+            <a href="https://www.youtube.com/watch?v=cTUYFAhnLhc" target="_blank" rel="noopener noreferrer">XOR Gate · Team 55</a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-crest" href="index.html" aria-label="Back to Great Hall">AB</a>
+      <p>The Academy of Knowledge</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Great Hall</a><a href="about.html">Archives</a><a href="journey.html">Future</a>
+        <a href="https://github.com/aygunbaba505-oss/Personal_Website_SITE1101" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <small>© Aygun Babayeva</small>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
